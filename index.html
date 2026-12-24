@@ -125,7 +125,7 @@ function applyView(){
     pv.classList.remove("t","k","w");
     pv.classList.add(cls);
   });
-  curHint.textContent=`当前下载：${state.size} · ${state.bg}底（预览已做国内 CDN 加速，切换底色与规格秒切不重载）`;
+  curHint.textContent=`当前下载：${state.size} · ${state.bg==="透明"?"透明底":state.bg}（预览已做国内 CDN 加速，切换底色与规格秒切不重载）`;
 }
 function seg(id,key){
   document.getElementById(id).addEventListener("click",e=>{
